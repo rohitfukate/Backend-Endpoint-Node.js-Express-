@@ -1,0 +1,4 @@
+GET /api/external/quote
+Fetches real-time data from Quotable API
+✔ Returns it to your frontend
+✔ Works on GCP Cloud Run
